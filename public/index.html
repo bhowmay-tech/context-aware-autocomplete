@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Context-Aware Smart Autocomplete — BHOWMAVERSE</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div>
+        <div class="eyebrow">MINOR 13 · Language Modeling</div>
+        <h1>Context-Aware Smart Autocomplete</h1>
+        <p class="subtitle">Trainable Trie + Bigram/Trigram Markov next-word prediction engine.</p>
+      </div>
+      <span class="badge">● LOCAL ENGINE READY</span>
+    </header>
+    
+        <div class="grid">
+          <section class="card"><h2>Live Input</h2><input id="inp" value="spatial interfaces " placeholder="Type to predict..." /><div id="sugs" style="margin-top:12px"></div></section>
+          <section class="card"><h2>Training Corpus</h2><textarea id="corpus"></textarea><div class="row"><button id="trainBtn">Retrain Model</button><span class="pill" id="stats"></span></div></section>
+        </div>
+      
+    <footer class="footer">
+      <span>BHOWMAVERSE · context-aware-autocomplete</span>
+      <span>MIT © 2026 Gagan Sai Sarva Bhowma</span>
+    </footer>
+  </main>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

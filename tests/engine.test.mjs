@@ -1,0 +1,2 @@
+import test from 'node:test';import assert from 'node:assert/strict';import { buildModel, predict } from '../src/engine.mjs';
+test('predicts context-aware next word using trigram priority', () => { const m = buildModel(); const r = predict(m, 'spatial interfaces '); assert.equal(r.suggestions[0].word, 'feel'); });

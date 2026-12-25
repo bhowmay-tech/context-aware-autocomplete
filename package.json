@@ -1,0 +1,17 @@
+{
+  "name": "context-aware-autocomplete",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Trie + Bigram/Trigram Markov language model predicting ranked next words with confidence scores.",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "license": "MIT",
+  "author": "Gagan Sai Sarva Bhowma <bhowma.y@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bhowmay-tech/context-aware-autocomplete.git"
+  }
+}
